@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clipboard Landing Page</title>
+  <meta name="description" content="Clipboard lets you track and organize everything you copy across all your devices." />
+  <link rel="icon" href="assets/images/favicon-32x32.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Skip link para acessibilidade -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="hero" aria-labelledby="hero-title">
+    <div class="hero__bg" aria-hidden="true"></div>
+
+    <div class="container hero__content">
+      <div class="hero__logo">
+        <!-- TODO: inserir logo principal em assets/images/logo.svg -->
+        <img src="assets/images/logo.svg" alt="Clipboard logo" />
+      </div>
+
+      <h1 id="hero-title" class="hero__title">
+        A history of everything you copy
+      </h1>
+
+      <p class="hero__subtitle">
+        Clipboard allows you to track and organize everything you copy.
+        Instantly access your clipboard on all your devices.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#downloads" class="btn btn--primary">
+          Download for iOS
+        </a>
+        <a href="#downloads" class="btn btn--secondary">
+          Download for Mac
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SECTION: Keep track of your snippets -->
+    <section class="section section--snippets" aria-labelledby="snippets-title">
+      <div class="container section__header">
+        <h2 id="snippets-title" class="section__title">
+          Keep track of your snippets
+        </h2>
+        <p class="section__subtitle">
+          Clipboard instantly stores any item you copy in the cloud, meaning you can access
+          your snippets immediately on all your devices. Our Mac and iOS apps will help you
+          organize everything.
+        </p>
+      </div>
+
+      <div class="container snippets">
+        <div class="snippets__image-wrapper">
+          <!-- TODO: inserir imagem do computador em assets/images/image-computer.png -->
+          <img
+            class="snippets__image"
+            src="assets/images/image-computer.png"
+            alt="Clipboard app on a desktop monitor"
+          />
+        </div>
+
+        <div class="snippets__features">
+          <article class="feature">
+            <h3 class="feature__title">Quick Search</h3>
+            <p class="feature__text">
+              Easily search your snippets by content, category, web address, application, and more.
+            </p>
+          </article>
+
+          <article class="feature">
+            <h3 class="feature__title">iCloud Sync</h3>
+            <p class="feature__text">
+              Instantly saves and syncs snippets across all your devices.
+            </p>
+          </article>
+
+          <article class="feature">
+            <h3 class="feature__title">Complete History</h3>
+            <p class="feature__text">
+              Retrieve any snippet from the first moment you started using the app.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: Access Clipboard Anywhere -->
+    <section class="section section--access" aria-labelledby="access-title">
+      <div class="container section__header">
+        <h2 id="access-title" class="section__title">
+          Access Clipboard anywhere
+        </h2>
+        <p class="section__subtitle">
+          Whether you’re on the go, or at your computer, you can access all your Clipboard
+          snippets in a few simple clicks.
+        </p>
+      </div>
+
+      <div class="container access__image-wrapper">
+        <!-- TODO: inserir imagem dos dispositivos em assets/images/image-devices.png -->
+        <img
+          class="access__image"
+          src="assets/images/image-devices.png"
+          alt="Clipboard app on a tablet and smartphone"
+        />
+      </div>
+    </section>
+
+    <!-- SECTION: Supercharge your workflow -->
+    <section class="section section--workflow" aria-labelledby="workflow-title">
+      <div class="container section__header">
+        <h2 id="workflow-title" class="section__title">
+          Supercharge your workflow
+        </h2>
+        <p class="section__subtitle">
+          We’ve got the tools to boost your productivity.
+        </p>
+      </div>
+
+      <div class="container workflow">
+        <article class="workflow-card">
+          <div class="workflow-card__icon">
+            <!-- TODO: inserir ícone em assets/icons/icon-blacklist.svg -->
+            <img src="assets/icons/icon-blacklist.svg" alt="" aria-hidden="true" />
+          </div>
+          <h3 class="workflow-card__title">Create blacklists</h3>
+          <p class="workflow-card__text">
+            Ensure sensitive information never makes its way to your clipboard by excluding certain sources.
+          </p>
+        </article>
+
+        <article class="workflow-card">
+          <div class="workflow-card__icon">
+            <!-- TODO: inserir ícone em assets/icons/icon-text.svg -->
+            <img src="assets/icons/icon-text.svg" alt="" aria-hidden="true" />
+          </div>
+          <h3 class="workflow-card__title">Plain text snippets</h3>
+          <p class="workflow-card__text">
+            Remove unwanted formatting from copied text for a consistent look.
+          </p>
+        </article>
+
+        <article class="workflow-card">
+          <div class="workflow-card__icon">
+            <!-- TODO: inserir ícone em assets/icons/icon-preview.svg -->
+            <img src="assets/icons/icon-preview.svg" alt="" aria-hidden="true" />
+          </div>
+          <h3 class="workflow-card__title">Sneak preview</h3>
+          <p class="workflow-card__text">
+            Quick preview of all snippets on your Clipboard for easy access.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION: Logos -->
+    <section class="section section--clients" aria-label="Companies using Clipboard">
+      <div class="container clients">
+        <div class="clients__item">
+          <!-- TODO: inserir logo Google em assets/images/logo-google.png -->
+          <img src="assets/images/logo-google.png" alt="Google" />
+        </div>
+        <div class="clients__item">
+          <!-- TODO: inserir logo IBM em assets/images/logo-ibm.png -->
+          <img src="assets/images/logo-ibm.png" alt="IBM" />
+        </div>
+        <div class="clients__item">
+          <!-- TODO: inserir logo Microsoft em assets/images/logo-microsoft.png -->
+          <img src="assets/images/logo-microsoft.png" alt="Microsoft" />
+        </div>
+        <div class="clients__item">
+          <!-- TODO: inserir logo HP em assets/images/logo-hp.png -->
+          <img src="assets/images/logo-hp.png" alt="Hewlett Packard Enterprise" />
+        </div>
+        <div class="clients__item">
+          <!-- TODO: inserir logo Vector Graphics em assets/images/logo-vector-graphics.png -->
+          <img src="assets/images/logo-vector-graphics.png" alt="Vector Graphics" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: Final CTA / Downloads -->
+    <section id="downloads" class="section section--downloads" aria-labelledby="downloads-title">
+      <div class="container section__header">
+        <h2 id="downloads-title" class="section__title">
+          Clipboard for iOS and Mac OS
+        </h2>
+        <p class="section__subtitle">
+          Available for free on the App Store. Download for Mac or iOS, sync with iCloud and you’re ready
+          to start adding to your clipboard.
+        </p>
+      </div>
+
+      <div class="container downloads__actions">
+        <button type="button" class="btn btn--primary js-download" data-platform="iOS">
+          Download for iOS
+        </button>
+        <button type="button" class="btn btn--secondary js-download" data-platform="Mac">
+          Download for Mac
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__content">
+      <div class="footer__brand">
+        <!-- TODO: inserir logo em versão pequena: assets/images/logo.svg -->
+        <a href="#top" aria-label="Back to top">
+          <img src="assets/images/logo.svg" alt="Clipboard logo" />
+        </a>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <a href="#" class="footer__link">FAQs</a>
+        <a href="#" class="footer__link">Contact Us</a>
+        <a href="#" class="footer__link">Privacy Policy</a>
+        <a href="#" class="footer__link">Press Kit</a>
+        <a href="#" class="footer__link">Install Guide</a>
+      </nav>
+
+      <div class="footer__social" aria-label="Social media">
+        <a href="#" class="footer__social-link" aria-label="Visit our Facebook">
+          <!-- TODO: inserir ícone Facebook em assets/icons/icon-facebook.svg -->
+          <img src="assets/icons/icon-facebook.svg" alt="" aria-hidden="true" />
+        </a>
+        <a href="#" class="footer__social-link" aria-label="Visit our Twitter">
+          <!-- TODO: inserir ícone Twitter em assets/icons/icon-twitter.svg -->
+          <img src="assets/icons/icon-twitter.svg" alt="" aria-hidden="true" />
+        </a>
+        <a href="#" class="footer__social-link" aria-label="Visit our Instagram">
+          <!-- TODO: inserir ícone Instagram em assets/icons/icon-instagram.svg -->
+          <img src="assets/icons/icon-instagram.svg" alt="" aria-hidden="true" />
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
